@@ -1,6 +1,6 @@
 # Declarative Automation Bundles Project
 
-This project uses Declarative Automation Bundles (DABs) for deployment. Add project-specific instructions below. testing
+This project uses Declarative Automation Bundles (DABs) for deployment. Add project-specific instructions below. testing for deployment actions
 
 ## For AI Agents: Use Databricks AI Tools
 
